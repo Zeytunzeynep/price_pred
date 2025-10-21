@@ -1,0 +1,20 @@
+data:
+  data_path : "C:/Users/zeyne/price_pred/housing.csv"
+  procces_data_path: "C:/Users/zeyne/price_pred/procces_housing.csv"
+  target_column : median_house_value
+
+
+model:
+  test_size : 0.2
+  train_size : 0.8
+  random_state : 42
+  model_path : "models/lr_model.joblib"
+  cv_folds : 7
+  cv_scoring : "neg_mean_squared_error"
+
+evaluate:
+  results_dir : "C:/Users/zeyne/price_pred/src/price_pred/results/"
+
+preprocessing:
+  missing_values:
+    numerical_strategy : "median"
